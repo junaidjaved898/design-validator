@@ -1,0 +1,22 @@
+display_information:
+  name: Design Validator
+  description: Validates Figma designs posted in the private design-validator group
+features:
+  bot_user:
+    display_name: Design Validator
+    always_online: true
+oauth_config:
+  scopes:
+    bot:
+      - groups:history
+      - groups:read
+      - chat:write
+      - reactions:write
+settings:
+  event_subscriptions:
+    bot_events:
+      - message.groups
+  interactivity:
+    is_enabled: false
+  socket_mode_enabled: true
+  token_rotation_enabled: false
